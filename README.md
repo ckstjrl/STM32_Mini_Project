@@ -2,11 +2,8 @@
 
 STM32F429I-DISC1 보드를 기반으로 DHT11 온·습도 센서, I2C LCD, RTC, 외부 인터럽트를 통합하여 환경 정보를 실시간으로 표시하고 사용자 입력에 따라 화면을 전환하는 임베디드 시스템 프로젝트입니다.
 
-![RTC_Digital_Clock](../STM32_Mini_Project/img/RTC_Digital_Clock.JPG)
+<img src="/img/RTC_Digital_Clock.JPG" width="30%">------인터럽트로 화면 전환-----><img src="/img/GPIO_Digital_Temp_Humi.JPG" width="30%">
 
-인터럽트로 화면 전환
-
-![GPIO_Digital_](../STM32_Mini_Project/img/GPIO_Digital_Temp_Humi.JPG)
 
 ## 프로젝트 개요
 
